@@ -13,6 +13,13 @@
     * Partial fix for https://github.com/lurcher/unixODBC/issues/238
     * Detect, report and abort() if mismatch in DM/Driver SQLWCHAR is found
     * Fix buffer overflow in isql get_args() (@xiejing-dev)
+    * Harden driver diagnostic text in pass-through and connect-time capture (jan-cipa and claude)
+    * Harden driver diagnostic text copies in __info.c (jan-cipa, igor-raits and claude)
+    * Fix Use-after-free and double-free in diagnostic lists when a handle is used from two threads (David-Engel)
+    * Allow skipping 'ODBC' section in GetSections
+    * Release parsed connection string on IM012 in SQLBrowseConnect(W) https://github.com/lurcher/unixODBC/issues/246
+    * Avoid O(N) global statement scan in __release_desc
+
 
 7-Oct-2025
 2.3.14
